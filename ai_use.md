@@ -1,0 +1,5 @@
+I used Hermes-agent to help scaffold this notebook and seed it with the provided code from the instructions. I asked for assistance in interpreting the assignment, and reviewing my work for alignment with the criteria as a final review to ensure I didn't forget anything. glad I did because I nearly forgot to fill out this document. 
+
+one thing I denied: the agent suggested swapping the provided code to use an agent that started at a random position rather than the provided code. I kept the provided agent code as is.
+
+something I'm still a bit fuzzy on: the relationship between random play and structured games. I thought that random in would mean random out, but it seems to have latched onto some more fundamental structures of the game. This puzzles me. Is this emergent behavior? is this just that it's seen it all already due to training game volume? (I'm pretty sure it's this one). Is it both? neither? puzzling. 
