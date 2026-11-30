@@ -30,7 +30,8 @@ Name:
 
 ## Repository layout
 
-- `corridor.ipynb` — corridor Q-learning assignment.
+- `assignment/corridor.ipynb` — corridor Q-learning assignment.
+- `assignment/Week6Assignment-Instructions.md` — original corridor assignment brief.
 - `tictactoe.ipynb` — Tic-Tac-Toe learning project.
 - `ai_use.md` — AI-use reflections for the two assignments.
-- `instructions/` — original assignment briefs.
+- `instructions/Week6Project-Instructions.md` — original Tic-Tac-Toe project brief.
